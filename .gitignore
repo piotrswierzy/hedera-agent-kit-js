@@ -64,3 +64,4 @@ temp/
 
 # coverage report
 typescript/coverage/
+typescript/examples/saucer-swap-plugin/
